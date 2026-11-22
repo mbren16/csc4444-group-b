@@ -1,0 +1,18 @@
+﻿# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Learned locally during play; each machine keeps its own
+data/opponents.json
+
+# Rebuilt automatically when retraining
+data/deal_pool.npz
+
+# Editor / OS clutter
+.vscode/
+.idea/
+Thumbs.db
